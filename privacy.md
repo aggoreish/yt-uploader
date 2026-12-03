@@ -1,6 +1,6 @@
 Privacy Policy for [Your App Name]
 
-Last updated: [date]
+Last updated: [date]s
 
 1. About the app
 [Your App Name] is a Windows desktop application developed by [your full name]
