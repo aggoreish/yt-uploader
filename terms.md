@@ -1,9 +1,9 @@
-Terms of Service for AG's Auto YouTube Uploader
+Terms of Service for AG Auto YouTube Uploader
 
 Last updated: 12/2
 
 1. Acceptance of terms
-By downloading, installing or using AG's Auto YouTube Uploader (the "App"), you agree to
+By downloading, installing or using AG Auto YouTube Uploader (the "App"), you agree to
 these Terms of Service. If you do not agree, do not use the App.
 
 2. What the App does
