@@ -1,9 +1,9 @@
-Privacy Policy for [Your App Name]
+Privacy Policy for AG's Auto YouTube Uploader
 
-Last updated: [date]s
+Last updated: 12/2
 
 1. About the app
-[Your App Name] is a Windows desktop application developed by [your full name]
+AG's Auto YouTube Uploader is a Windows desktop application developed by AG
 for personal use. It lets the owner upload their own video files to their own
 YouTube channel and add them to a playlist. The app runs entirely on the
 user's computer. There is no website backend and no developer-operated server.
@@ -57,4 +57,5 @@ The app is not directed to children.
 Any changes to this policy will be posted on this page with a new date.
 
 11. Contact
-[your full name] - [your email address]
+AG 
+
