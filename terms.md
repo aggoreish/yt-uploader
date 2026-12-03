@@ -1,13 +1,13 @@
-Terms of Service for [Your App Name]
+Terms of Service for AG's Auto YouTube Uploader
 
-Last updated: [date]
+Last updated: 12/2
 
 1. Acceptance of terms
-By downloading, installing or using [Your App Name] (the "App"), you agree to
+By downloading, installing or using AG's Auto YouTube Uploader (the "App"), you agree to
 these Terms of Service. If you do not agree, do not use the App.
 
 2. What the App does
-The App is a Windows desktop tool developed by [your full name] (the
+The App is a Windows desktop tool developed by AG (the
 "Developer"). It lets you upload video files from your own computer to your
 own YouTube channel, set their title, description and recording date, set them
 to unlisted, and add them to a playlist you choose. The App runs on your
@@ -69,4 +69,4 @@ These Terms are governed by the laws of [your state/country], without regard to
 conflict-of-law rules.
 
 12. Contact
-[your full name] - [your email address]
+AG
