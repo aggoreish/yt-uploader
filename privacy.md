@@ -93,7 +93,7 @@ Any changes will be posted on this page with a new "Last updated" date.
 
 ## 12. Contact
 
-[your full name]
-Email: [your email address]
+Abbas Goreish 
+Email: aggoreish@outlook.com
 
 Back to the [home page](https://aggoreish.github.io/yt-uploader/).
